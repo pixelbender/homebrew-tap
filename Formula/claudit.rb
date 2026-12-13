@@ -1,28 +1,28 @@
 class Claudit < Formula
   desc "Terminal UI that shows Claude Code's agents at work in a make-believe IDE"
   homepage "https://github.com/pixelbender/claudit"
-  version "0.6.0"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pixelbender/claudit/releases/download/v0.6.0/claudit-0.6.0-darwin-arm64.tar.gz"
-      sha256 "28a607986f6581e6790badef58d0fda6aa701cdcdd19e11056cd9c5ecd3736d3"
+      url "https://github.com/pixelbender/claudit/releases/download/v0.7.0/claudit-0.7.0-darwin-arm64.tar.gz"
+      sha256 "5b547da8302f377af148c3c5f599aa73e1566d093ab5763f0e36593c93873dc2"
     end
     on_intel do
-      url "https://github.com/pixelbender/claudit/releases/download/v0.6.0/claudit-0.6.0-darwin-amd64.tar.gz"
-      sha256 "a6024c8b78d5ac5f2db823283bc9a6220555ca6939f719723a63adf1c35f9534"
+      url "https://github.com/pixelbender/claudit/releases/download/v0.7.0/claudit-0.7.0-darwin-amd64.tar.gz"
+      sha256 "73b2e68b88c78fb13185b89581deb0e57717a34bd063ed877fd2beda42e506da"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pixelbender/claudit/releases/download/v0.6.0/claudit-0.6.0-linux-arm64.tar.gz"
-      sha256 "c0d41fc649ae124eaaae36daca172c1422c99f445c8d9118c168681d3235f493"
+      url "https://github.com/pixelbender/claudit/releases/download/v0.7.0/claudit-0.7.0-linux-arm64.tar.gz"
+      sha256 "11eae239d7d91f7b23d715fed02ac466b0c2e9a84bcd05b050b50d412990e925"
     end
     on_intel do
-      url "https://github.com/pixelbender/claudit/releases/download/v0.6.0/claudit-0.6.0-linux-amd64.tar.gz"
-      sha256 "ad6ae1a37a13246da1b4868099c3883011aafcaf3f7728e8bd6e8976f220a75d"
+      url "https://github.com/pixelbender/claudit/releases/download/v0.7.0/claudit-0.7.0-linux-amd64.tar.gz"
+      sha256 "8a8aa07fe4920aaf9bb9f75055f6cee23842abcb622468a62c8d6ac94b6a596a"
     end
   end
 
